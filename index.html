@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>selamat malam</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f864cc;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            
+        }
+        .card {
+            background-color: #ffffff;
+            width: 350px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            text-align: center;
+            padding: 20px;
+        }
+        .card img {
+            width: 100%;
+            height: auto;
+            border-radius: 15px 15px 0 0;
+        }
+        .card h1 {
+            color: #e45eb7;
+            margin: 20px 0 10px;
+            font-size: 24px;
+        }
+        .card p {
+            color: #555;
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+        .button {
+            background-color: #d53a47;
+            color: #ffffff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .button:hover {
+            background-color: #b3303b;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>makasi ya sayang</h1>
+        <p>
+            sayang akuuu, aku tau hari ini pasti kamu cape banget, dari pagi sampe sore kerja, ga ada waktu istirahat
+            lanjut nemeni temen kamu ke mall, di tambah tadi kena macet. ayo istirahat, biar aku yang manjain kamu malam
+            ini. aku pengen banget liat wajah kamu yang lelah itu berubah jadi senyum manis, pengen usap rambut kamu
+            pelan pelan, terus nyuri satu kecupan di pipi atau dua atau tiga. sekarang, sudah waktuny kamu istirahat,
+            lepasin semua capeny, tinggalkan semua beban di luar sana, dan biarkan tubuh kamu rileks. kamu tidak harus
+            mikirin apapun lagi malam ini, cukup nikmatin waktu buat dirimu sendiri. aku ada di sini, slalu siap jadi
+            tempat kamu bersandar, cerita. I LOVE YOU MORE SAYANG AKU CANTIK AKUUU
+        </p>
+    </div>
+<audio autoplay loop>
+    <source src="audio/aaa.mp3" type=" audio/mpeg" />
+  </audio>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const audio = document.querySelector("audio");
+      const userInteraction = () => {
+        audio.play();
+        document.removeEventListener("click", userInteraction);
+      };
+      document.addEventListener("click", userInteraction);
+    });
+  </script>
+</body>
+</html> 
